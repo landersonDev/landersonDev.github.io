@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>It's Good! Support</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: friendly, plain-spoken game support; short answers, no legalese walls.
+   IDEA: a stadium scoreboard page: sky, stands, grass, the uprights, Gloop on the sideline.
+   PICTURE: the kicking view from the game, drawn in SVG, filling the top band.
+   COLOUR and TYPE: sky blue to field green, goalpost yellow accent, Gloop purple; Nunito 900 titles.
+   LAYOUT: scene band with title, sticky section links, then Support and Privacy on calm white cards. */
+:root{color-scheme:light dark;--bg:light-dark(#f3f7f2,#0d1a12);--card:light-dark(#ffffff,#13251a);--ink:light-dark(#14231a,#e8f2ea);--soft:light-dark(#4a5d50,#a9bfae);--line:light-dark(#dbe6dc,#24402d);--gold:#f5c542;--purple:#9e61f2;--green:#3fa857}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px}
+a{color:inherit}
+.hero{position:relative;background:linear-gradient(#4f9ff0,#a8d6ff 60%,#3fa857 60%);overflow:hidden}
+.hero svg{display:block;width:100%;height:auto;max-height:420px}
+.hero .title{position:absolute;left:max(5vw,16px);top:clamp(14px,4vw,40px);color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.18)}
+.hero h1{margin:0;font-size:clamp(36px,7vw,58px);line-height:1.05;font-weight:900;color:var(--gold);text-shadow:0 3px 0 rgba(0,0,0,.2)}
+.hero p{margin:4px 0 0;font-weight:700;font-size:clamp(15px,2.2vw,19px)}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .row{display:flex;gap:6px;flex-wrap:wrap;max-width:860px;margin:0 auto;padding:10px max(5vw,16px)}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:22px;text-decoration:none;font-weight:800;background:var(--card);border:1px solid var(--line)}
+nav a:focus-visible,summary:focus-visible{outline:3px solid var(--purple);outline-offset:2px}
+main{max-width:860px;margin:0 auto;padding:clamp(20px,4vw,44px) max(5vw,16px) 60px}
+section{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,40px);margin-bottom:28px}
+h2{font-size:clamp(28px,4.5vw,40px);line-height:1.1;margin:0 0 6px;font-weight:900;text-wrap:balance}
+h3{font-size:19px;margin:26px 0 6px;font-weight:900}
+.lede{color:var(--soft);margin:0 0 10px}
+ul{padding-left:1.2em;margin:8px 0}li{margin:4px 0}
+.points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}
+.points div{border-radius:16px;padding:12px;text-align:center;background:light-dark(#fff7dc,#2a2410);border:1px solid light-dark(#f3e2a4,#4a3f1c)}
+.points b{display:block;font-size:28px;font-weight:900;color:light-dark(#9b7400,#f5c542)}
+.points span{font-size:14px;color:var(--soft);white-space:nowrap}
+details{border-top:1px solid var(--line);padding:4px 0}
+summary{cursor:pointer;font-weight:800;min-height:44px;display:flex;align-items:center}
+details p{margin:0 0 12px;color:var(--soft)}
+.big{font-size:19px;font-weight:800;margin:10px 0 18px;padding:14px 16px;border-radius:14px;background:light-dark(#efe5ff,#241a38);border:1px solid light-dark(#dccbfb,#3d2c5e)}
+.contact{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px;font-weight:800}
+.contact span{font-weight:700;color:var(--soft)}
+footer{text-align:center;color:var(--soft);font-size:14px;padding:0 16px 40px}
+@media(max-width:600px){.points{grid-template-columns:minmax(0,1fr)}.hero svg{min-height:230px;object-fit:cover}}
+@media(prefers-reduced-motion:no-preference){#flag1,#flag2{animation:flap .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:left center}#gloop{animation:wob 1s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center bottom}}
+@keyframes flap{to{transform:scaleX(.8)}}@keyframes wob{to{transform:scale(1.04,.96)}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <svg viewBox="0 0 800 420" preserveAspectRatio="xMidYMax slice" role="img" aria-label="The kicking view from It's Good!: goalposts, the stands, the ball on its tee, and Gloop cheering on the sideline">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f9ff0"/><stop offset="1" stop-color="#a8d6ff"/></linearGradient>
+    </defs>
+    <rect width="800" height="232" fill="url(#sky)"/>
+    <rect y="186" width="800" height="50" fill="#57478d"/>
+    <rect y="184" width="800" height="3" fill="#7b6bb0"/>
+    <g id="crowd"></g>
+    <rect y="236" width="800" height="184" fill="#3fa857"/>
+    <rect y="262" width="800" height="22" fill="#4cb864"/><rect y="310" width="800" height="34" fill="#4cb864"/><rect y="378" width="800" height="42" fill="#4cb864"/>
+    <rect y="238" width="800" height="2" fill="#fff" opacity=".8"/>
+    <g stroke="#fff" stroke-opacity=".75"><line x1="0" y1="252" x2="800" y2="252" stroke-width="1.5"/><line x1="0" y1="276" x2="800" y2="276" stroke-width="2"/><line x1="0" y1="320" x2="800" y2="320" stroke-width="3"/></g>
+    <!-- Goal -->
+    <rect x="394" y="196" width="12" height="42" rx="3" fill="#33407f"/>
+    <g stroke="#f5c542" stroke-linecap="round" fill="none">
+      <line x1="400" y1="196" x2="400" y2="168" stroke-width="7"/>
+      <line x1="334" y1="168" x2="466" y2="168" stroke-width="6"/>
+      <line x1="334" y1="168" x2="334" y2="30" stroke-width="5"/>
+      <line x1="466" y1="168" x2="466" y2="30" stroke-width="5"/>
+    </g>
+    <path id="flag1" d="M334 31 L360 37 L334 44 Z" fill="#ff5a5a"/>
+    <path id="flag2" d="M466 31 L492 37 L466 44 Z" fill="#ff5a5a"/>
+    <!-- Ball on tee -->
+    <ellipse cx="400" cy="392" rx="38" ry="9" fill="#000" opacity=".18"/>
+    <path d="M384 392 h32 l-6 -10 h-20 z" fill="#e8823c"/>
+    <g transform="translate(400 350) rotate(-7)">
+      <ellipse rx="22" ry="34" fill="#9a4c28" stroke="#5f2d14" stroke-width="2"/>
+      <path d="M-14 -24 q14 -6 28 0 M-14 24 q14 6 28 0" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <path d="M0 -14 v28 M-5 -9 h10 M-5 -3 h10 M-5 3 h10 M-5 9 h10" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+    <!-- Gloop -->
+    <g id="gloop" transform="translate(96 296) scale(1.05)">
+      <ellipse cx="50" cy="94" rx="30" ry="3.5" fill="#000" opacity=".1"/>
+      <path d="M16 86 C12 40 30 18 50 18 C70 18 88 40 84 86 Q78 92 72 86 Q67 96 62 86 Q51 90 40 86 Q34 98 28 86 Q22 90 16 86 Z" fill="#9e61f2"/>
+      <ellipse cx="36" cy="34" rx="7" ry="4" fill="#fff" opacity=".45"/>
+      <rect x="80" y="60" width="5" height="16" rx="2.5" fill="#9e61f2"/><circle cx="82.5" cy="77" r="3.5" fill="#9e61f2"/>
+      <path d="M38 55 Q50 38 62 55" stroke="#29213a" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+      <path d="M41 70 Q50 81 59 70 Z" fill="#29213a"/>
+    </g>
+  </svg>
+  <div class="title">
+    <h1>It's Good!</h1>
+    <p>Support &amp; Privacy</p>
+  </div>
+</header>
+
+<nav aria-label="Sections"><div class="row">
+  <a href="#support">Help</a>
+  <a href="#faq">Questions</a>
+  <a href="#privacy">Privacy policy</a>
+  <a href="#contact">Contact</a>
+</div></nav>
+
+<main>
+<section id="support">
+  <h2>How to play</h2>
+  <p class="lede">Flick the ball through the uprights. Every make moves you back 3 yards. Three misses and your run is over.</p>
+  <ul>
+    <li><b>Kick:</b> flick up from the ball. A faster flick kicks harder, and the angle of your flick aims it.</li>
+    <li><b>Wind:</b> watch the flags on top of the uprights. They show which way the wind blows and how strong it is.</li>
+    <li><b>Long range:</b> make it from 65 yards and every kick after that comes from a random spot between 45 and 65 yards, with more wind and sharper angles.</li>
+  </ul>
+  <h3>Points per make</h3>
+  <div class="points">
+    <div><b>1</b><span>under 40 yd</span></div>
+    <div><b>2</b><span>40 to 49 yd</span></div>
+    <div><b>3</b><span>50 yd and beyond</span></div>
+  </div>
+  <h3>On a foldable iPhone</h3>
+  <ul>
+    <li><b>Folded:</b> the full game on one screen.</li>
+    <li><b>Open like a book:</b> the game on one side and a stats panel on the other. Tap the swap button to move the panel to the other side.</li>
+    <li><b>Open and propped up like a laptop:</b> the goal sits on the top half and your ball on the bottom, and the kick flies across the fold.</li>
+  </ul>
+  <h3>Colorways and settings</h3>
+  <p>Tap Gloop any time to pick a colorway. It repaints the end zone, the stands and Gloop's jersey. The gear button opens Settings, where you can also choose the panel side, Gloop's jersey number (00 or random), and turn sound and vibration on or off.</p>
+</section>
+
+<section id="faq">
+  <h2>Questions</h2>
+  <details><summary>How do I reset my best score?</summary><p>Your best score is saved only on your iPhone. Deleting the app and installing it again resets it.</p></details>
+  <details><summary>The game is silent.</summary><p>Check that Sound is on in the game's Settings, and that your iPhone isn't in Silent mode or turned all the way down.</p></details>
+  <details><summary>My kicks keep falling short.</summary><p>Flick faster. Kick power comes from the speed of your flick, not its length. From long range, a quick, sharp flick works best.</p></details>
+  <details><summary>Does the game need an internet connection?</summary><p>No. It plays fully offline. Ads only load when you're connected.</p></details>
+  <details><summary>Are there ads or in-app purchases?</summary><p>The game is free and supported by ads: a short ad every few runs, never in the middle of a kick, and an optional ad you can choose to watch for one more miss. There's nothing to buy, and every colorway is free.</p></details>
+  <details><summary>Can I turn off ad tracking?</summary><p>Yes. When the game first opens, iOS asks whether It's Good! may track you. You can change your answer any time in Settings &gt; Privacy &amp; Security &gt; Tracking. Without tracking you still see ads, just less personalized ones.</p></details>
+</section>
+
+<section id="privacy">
+  <h2>Privacy policy</h2>
+  <p class="lede">Effective November 30, 2026. Developer: Lamar Anderson.</p>
+  <p class="big">The developer doesn't collect or sell your personal information. The game shows ads from Google AdMob, which collects some data to show and measure those ads.</p>
+  <h3>What stays on your iPhone</h3>
+  <p>The game saves your best score and your settings (colorway, panel side, jersey number, sound and vibration) on your device. This never leaves your iPhone and is not sent to the developer. Deleting the app removes it.</p>
+  <h3>Ads from Google AdMob</h3>
+  <p>It's Good! is free and shows ads through Google AdMob. To show, limit and measure ads, and to prevent fraud, Google may collect:</p>
+  <ul>
+    <li>Your device's advertising identifier, only if you allow tracking when the game asks.</li>
+    <li>Your IP address and approximate location (city or region, never precise GPS).</li>
+    <li>Information about the ads you see and tap, and basic device and app details.</li>
+  </ul>
+  <p>How Google uses this data is described in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
+  <h3>Your choices</h3>
+  <ul>
+    <li><b>Tracking:</b> the first time the game opens, iOS asks whether It's Good! may track you across other companies' apps and websites. If you say no, the advertising identifier isn't shared and ads are less personalized. Change it any time in Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
+    <li><b>Europe and the UK:</b> players there see Google's consent message and can choose how their data is used for ads.</li>
+  </ul>
+  <h3>What the game doesn't do</h3>
+  <ul>
+    <li>No accounts or sign-in.</li>
+    <li>No access to your contacts, photos, precise location, camera or microphone.</li>
+    <li>No analytics beyond what AdMob collects for ads.</li>
+  </ul>
+  <h3>Children</h3>
+  <p>The game is suitable for all ages but isn't directed at children under 13, and the developer doesn't knowingly collect personal information from them.</p>
+  <h3>Changes</h3>
+  <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Questions, bug reports or ideas? Get in touch with the developer, Lamar Anderson.</p>
+  <p class="contact">Email: <a href="mailto:landersonjr31@yahoo.com">landersonjr31@yahoo.com</a></p>
+</section>
+</main>
+<footer>It's Good! is not affiliated with any sports league or team.</footer>
+
+<script>
+{
+  const g = document.getElementById('crowd');
+  const cols = ['#ffffff', '#f5c542', '#ff7a6b', '#8fd3ff', '#b88cf5'];
+  let s = 7, out = '';
+  const rnd = () => (s = (s * 9301 + 49297) % 233280) / 233280;
+  for (let i = 0; i < 260; i++) {
+    out += `<circle cx="${(rnd() * 800).toFixed(1)}" cy="${(192 + rnd() * 40).toFixed(1)}" r="${(1.6 + rnd() * 1.6).toFixed(1)}" fill="${cols[Math.floor(rnd() * cols.length)]}"/>`;
+  }
+  g.innerHTML = out;
+}
+</script>
+</body>
+</html>
