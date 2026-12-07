@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smoop Tiles: Support and Privacy</title>
+<meta name="description" content="Help, questions and the privacy policy for Smoop Tiles, a calm tile-matching puzzle for iPhone.">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+/* Same layout as the It's Good! page; Smoop Tiles colors: lavender sky, peach glow, cream tiles. */
+:root{color-scheme:light dark;--bg:light-dark(#f7f2fd,#16121f);--card:light-dark(#ffffff,#211b2e);--ink:light-dark(#2e2442,#ece6f7);--soft:light-dark(#5f5574,#b6abc9);--line:light-dark(#e6dcf5,#372d4a);--purple:#9e61f2;--gold:#ffbd1f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px}
+a{color:inherit}
+.hero{position:relative;background:linear-gradient(#c7c3f8,#f6dcea 70%,#ffe3cf);overflow:hidden}
+.hero svg{display:block;width:100%;height:auto;max-height:360px}
+.hero .title{position:absolute;left:max(5vw,16px);top:clamp(14px,4vw,40px)}
+.hero h1{margin:0;font-size:clamp(36px,7vw,58px);line-height:1.05;font-weight:900;color:#2e2442}
+.hero p{margin:4px 0 0;font-weight:700;font-size:clamp(15px,2.2vw,19px);color:#5f5574}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .row{display:flex;gap:6px;flex-wrap:wrap;max-width:860px;margin:0 auto;padding:10px max(5vw,16px)}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:22px;text-decoration:none;font-weight:800;background:var(--card);border:1px solid var(--line)}
+nav a:focus-visible,summary:focus-visible{outline:3px solid var(--purple);outline-offset:2px}
+main{max-width:860px;margin:0 auto;padding:clamp(20px,4vw,44px) max(5vw,16px) 60px}
+section{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,40px);margin-bottom:28px}
+h2{font-size:clamp(28px,4.5vw,40px);line-height:1.1;margin:0 0 6px;font-weight:900;text-wrap:balance}
+h3{font-size:19px;margin:26px 0 6px;font-weight:900}
+.lede{color:var(--soft);margin:0 0 10px}
+ul{padding-left:1.2em;margin:8px 0}li{margin:4px 0}
+details{border-top:1px solid var(--line);padding:4px 0}
+summary{cursor:pointer;font-weight:800;min-height:44px;display:flex;align-items:center}
+details p{margin:0 0 12px;color:var(--soft)}
+.big{font-size:19px;font-weight:800;margin:10px 0 18px;padding:14px 16px;border-radius:14px;background:light-dark(#efe5ff,#2a1f40);border:1px solid light-dark(#dccbfb,#43335f)}
+footer{text-align:center;color:var(--soft);font-size:14px;padding:0 16px 40px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <!-- A little pile of tiles under the sky, with Smoop (one big eye, a smile) on top. -->
+  <svg viewBox="0 0 1000 360" role="img" aria-label="Smoop sitting on a pile of tiles">
+    <defs>
+      <linearGradient id="face" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fff4e0"/></linearGradient>
+      <g id="tile"><rect x="0" y="8" width="84" height="84" rx="18" fill="#d6c4a6"/><rect x="0" y="0" width="84" height="84" rx="18" fill="url(#face)"/></g>
+      <g id="mini"><path d="M-17 14 Q-17 -18 0 -18 Q17 -18 17 14 Q12 9 8.5 14 Q4 9 0 14 Q-4 9 -8.5 14 Q-12 9 -17 14Z"/><circle cx="1" cy="-4" r="7.5" fill="#fff"/><circle cx="2" cy="-3" r="4" fill="#2e2442"/></g>
+    </defs>
+    <ellipse cx="760" cy="380" rx="420" ry="120" fill="#d9c9f2"/>
+    <g transform="translate(600 210)">
+      <use href="#tile" x="0" y="40"/><use href="#tile" x="92" y="40"/><use href="#tile" x="184" y="40"/>
+      <use href="#tile" x="46" y="-10"/><use href="#tile" x="138" y="-10"/>
+      <g transform="translate(42 82)" fill="#f45b66"><use href="#mini"/></g>
+      <g transform="translate(134 82)" fill="#458ffa"><use href="#mini"/></g>
+      <g transform="translate(226 82)" fill="#ffcc33"><use href="#mini"/></g>
+      <g transform="translate(88 32)" fill="#55cc73"><use href="#mini"/></g>
+      <g transform="translate(180 32)" fill="#ff9438"><use href="#mini"/></g>
+    </g>
+    <!-- Smoop: a purple blob with wavy feet, one big eye and a smile. -->
+    <g transform="translate(784 150)">
+      <path d="M-46 40 Q-46 -50 0 -50 Q46 -50 46 40 Q34 28 23 40 Q11 28 0 40 Q-11 28 -23 40 Q-34 28 -46 40Z" fill="#9e61f2"/>
+      <ellipse cx="-20" cy="-30" rx="11" ry="6" fill="#fff" opacity=".35"/>
+      <circle cx="2" cy="-8" r="19" fill="#fff"/><circle cx="5" cy="-6" r="10" fill="#2e2442"/><circle cx="1" cy="-11" r="3.5" fill="#fff"/>
+      <path d="M-9 20 Q2 28 13 20" stroke="#2e2442" stroke-width="4" fill="none" stroke-linecap="round"/>
+    </g>
+    <g fill="#fff" opacity=".8">
+      <path d="M520 60l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/><path d="M930 90l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/><path d="M440 170l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/>
+    </g>
+  </svg>
+  <div class="title">
+    <h1>Smoop Tiles</h1>
+    <p>A calm tile-matching puzzle for iPhone</p>
+  </div>
+</header>
+
+<nav aria-label="On this page">
+  <div class="row">
+    <a href="#support">How to play</a>
+    <a href="#faq">Questions</a>
+    <a href="#privacy">Privacy</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main>
+<section id="support">
+  <h2>How to play</h2>
+  <p class="lede">Tiles are piled up in a shape. Tap a tile that isn't covered to move it into your tray. Three of the same Smoop pop. Clear the whole pile to win.</p>
+  <ul>
+    <li><b>The tray</b> holds 7 tiles. If it fills up without three alike, the level ends and you can try again right away.</li>
+    <li><b>Covered tiles</b> look shaded. You can only tap tiles with nothing on top of them.</li>
+    <li><b>Stars:</b> finish with plenty of room left in your tray to earn up to 3 stars.</li>
+    <li><b>Mystery tiles</b> (from world 3) hide under a "?" until you uncover them.</li>
+    <li><b>Locked tiles</b> (from world 4) open after you clear a few matches. The number on the lock shows how many more.</li>
+  </ul>
+  <h3>Helpers</h3>
+  <p>Every level gives you 2 Undo, 1 Shuffle and 3 Hints. Undo takes back your last tap, Shuffle mixes up the pictures on the tiles left, and Hint lights up a good tile to tap.</p>
+  <h3>On a foldable iPhone</h3>
+  <p>Open like a book, the tiles sit on one side and the tray and helpers on the other. Tap <b>Switch sides</b> at the top to swap them.</p>
+</section>
+
+<section id="faq">
+  <h2>Questions</h2>
+  <details><summary>Is every level possible?</summary><p>Yes. Every level is built so it can be won. If you get stuck, try Undo or Shuffle, or start the level again.</p></details>
+  <details><summary>How do I start over from level 1?</summary><p>Your progress is saved only on your iPhone. Deleting the app and installing it again starts you fresh.</p></details>
+  <details><summary>The game is silent.</summary><p>Tap the speaker button to turn sound on, and check that your iPhone isn't in Silent mode or turned all the way down.</p></details>
+  <details><summary>Does it need an internet connection?</summary><p>No. It plays fully offline. Ads only load when you're connected.</p></details>
+  <details><summary>Are there ads or in-app purchases?</summary><p>The game is free and supported by one small banner ad at the bottom of the screen. There are no full-screen ads and no in-app purchases.</p></details>
+  <details><summary>Is it in other languages?</summary><p>Yes: English and Spanish. It follows your iPhone's language.</p></details>
+</section>
+
+<section id="privacy">
+  <h2>Privacy policy</h2>
+  <p class="lede">Effective December 6, 2026. Developer: Lamar Anderson.</p>
+  <p class="big">The developer doesn't collect or sell your personal information. The game shows ads from Google AdMob, which collects some data to show and measure those ads.</p>
+
+  <h3>What stays on your iPhone</h3>
+  <p>The game saves your stars on each level and your settings (sound, and which side the tiles go on when a foldable iPhone is open) on your device. This never leaves your iPhone and is not sent to the developer. Deleting the app removes it.</p>
+
+  <h3>Ads from Google AdMob</h3>
+  <p>Smoop Tiles is free and shows a small banner ad through Google AdMob. To show, limit and measure ads, and to prevent fraud, Google may collect:</p>
+  <ul>
+    <li>Your IP address and approximate location (city or region, never precise GPS).</li>
+    <li>Information about the ads you see and tap, and basic device and app details.</li>
+  </ul>
+  <p>The game never asks to track you, so your device's advertising identifier is not shared and ads are not personalized based on your activity in other companies' apps. How Google uses this data is described in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
+
+  <h3>Your choices</h3>
+  <p><b>Europe and the UK:</b> players there see Google's consent message and can choose how their data is used for ads.</p>
+
+  <h3>What the game doesn't do</h3>
+  <ul>
+    <li>No accounts or sign-in.</li>
+    <li>No access to your contacts, photos, precise location, camera or microphone.</li>
+    <li>No analytics beyond what AdMob collects for ads.</li>
+  </ul>
+
+  <h3>Children</h3>
+  <p>The game is suitable for all ages but isn't directed at children under 13, and the developer doesn't knowingly collect personal information from them.</p>
+
+  <h3>Changes</h3>
+  <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Questions, bug reports or ideas? Get in touch with the developer, Lamar Anderson.</p>
+  <p><b>Email:</b> <a href="mailto:landersonjr31@yahoo.com">landersonjr31@yahoo.com</a></p>
+</section>
+</main>
+
+<footer>Smoop Tiles is made by Smoop Games. · <a href="../">All Smoop Games</a></footer>
+</body>
+</html>

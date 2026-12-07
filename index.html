@@ -12,8 +12,9 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-
 main{max-width:760px;margin:0 auto;padding:clamp(28px,6vw,64px) max(5vw,16px)}
 h1{font-size:clamp(32px,6vw,46px);line-height:1.05;margin:0 0 6px;font-weight:900}
 .lede{color:var(--soft);margin:0 0 28px}
-.app{display:flex;gap:18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px}
+.app{margin-bottom:16px;display:flex;gap:18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px}
 .icon{flex:none;width:72px;height:72px;border-radius:18px;background:linear-gradient(#4f9ff0 55%,#3fa857 55%);display:grid;place-items:center}
+.icon.tiles{background:linear-gradient(#bfa3ff,#ffb39b)}
 .app h2{margin:0;font-size:24px;font-weight:900}
 .app p{margin:2px 0 10px;color:var(--soft)}
 .links{display:flex;gap:8px;flex-wrap:wrap}
@@ -35,6 +36,19 @@ footer{color:var(--soft);font-size:14px;margin-top:36px}
       <div class="links">
         <a href="itsgood/#support">Support</a>
         <a href="itsgood/#privacy">Privacy policy</a>
+      </div>
+    </div>
+  </div>
+  <div class="app">
+    <div class="icon tiles" aria-hidden="true">
+      <svg width="44" height="44" viewBox="0 0 44 44"><rect x="6" y="9" width="32" height="30" rx="8" fill="#e9dcc4"/><rect x="6" y="6" width="32" height="30" rx="8" fill="#fffaf0"/><path d="M13 30Q13 13 22 13Q31 13 31 30Q28 27 26.5 30Q24.5 27 22 30Q19.5 27 17.5 30Q15.5 27 13 30Z" fill="#9e61f2"/><circle cx="22.5" cy="20" r="4.2" fill="#fff"/><circle cx="23" cy="20.5" r="2.2" fill="#2e2442"/></svg>
+    </div>
+    <div>
+      <h2>Smoop Tiles</h2>
+      <p>A calm tile-matching puzzle: match three Smoops and clear the pile, across 200 cozy levels.</p>
+      <div class="links">
+        <a href="smooptiles/#support">Support</a>
+        <a href="smooptiles/#privacy">Privacy policy</a>
       </div>
     </div>
   </div>
