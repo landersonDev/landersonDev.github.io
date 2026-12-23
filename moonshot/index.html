@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moonshot!: Support and Privacy</title>
+<meta name="description" content="Help, questions and the privacy policy for Moonshot!, a home run derby for iPhone.">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+/* Same layout as the It's Good! page; Moonshot! colors: blue sky, grass and gold. */
+:root{color-scheme:light dark;--bg:light-dark(#f1f8fd,#0e141b);--card:light-dark(#ffffff,#18222d);--ink:light-dark(#2e2442,#ece6f7);--soft:light-dark(#5f5574,#b6abc9);--line:light-dark(#d3e5f2,#2b3b4c);--purple:#9e61f2;--gold:#ffbd1f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px}
+a{color:inherit}
+.hero{position:relative;background:linear-gradient(#3880e6,#9ed6ff);overflow:hidden}
+.hero svg{display:block;width:100%;height:auto;max-height:360px;overflow:visible}
+.hero .title{position:absolute;left:max(5vw,16px);top:clamp(14px,4vw,40px)}
+.hero h1{margin:0;font-size:clamp(36px,7vw,58px);line-height:1.05;font-weight:900;color:#fff;text-shadow:0 3px 0 #1d4f9c}
+.hero p{margin:4px 0 0;font-weight:700;font-size:clamp(15px,2.2vw,19px);color:#fff;text-shadow:0 1px 4px #1d4f9c}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .row{display:flex;gap:6px;flex-wrap:wrap;max-width:860px;margin:0 auto;padding:10px max(5vw,16px)}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:22px;text-decoration:none;font-weight:800;background:var(--card);border:1px solid var(--line)}
+nav a:focus-visible,summary:focus-visible{outline:3px solid var(--purple);outline-offset:2px}
+main{max-width:860px;margin:0 auto;padding:clamp(20px,4vw,44px) max(5vw,16px) 60px}
+section{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,40px);margin-bottom:28px}
+h2{font-size:clamp(28px,4.5vw,40px);line-height:1.1;margin:0 0 6px;font-weight:900;text-wrap:balance}
+h3{font-size:19px;margin:26px 0 6px;font-weight:900}
+.lede{color:var(--soft);margin:0 0 10px}
+ul{padding-left:1.2em;margin:8px 0}li{margin:4px 0}
+details{border-top:1px solid var(--line);padding:4px 0}
+summary{cursor:pointer;font-weight:800;min-height:44px;display:flex;align-items:center}
+details p{margin:0 0 12px;color:var(--soft)}
+.big{font-size:19px;font-weight:800;margin:10px 0 18px;padding:14px 16px;border-radius:14px;background:light-dark(#efe5ff,#2a1f40);border:1px solid light-dark(#dccbfb,#43335f)}
+footer{text-align:center;color:var(--soft);font-size:14px;padding:0 16px 40px}
+@media(max-width:600px){.hero{padding-top:72px}html{scroll-padding-top:136px}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <!-- Smoop at the plate, and Sludge's blimp about to get what's coming. -->
+  <svg viewBox="0 0 1000 360" role="img" aria-label="Smoop at bat, with Sludge's blimp in the sky">
+    <rect x="-1000" y="236" width="3000" height="30" fill="#1f5938"/><rect x="-1000" y="233" width="3000" height="5" fill="#ffd140"/>
+    <rect x="-1000" y="266" width="3000" height="110" fill="#45a854"/><path d="M-1000 290H2000M-1000 322H2000" stroke="#4fb95f" stroke-width="12"/>
+    <path d="M600 262 Q680 60 780 118" stroke="#fff" stroke-width="4" stroke-dasharray="3 14" stroke-linecap="round" fill="none"/>
+    <g transform="translate(850 105) scale(.95)">
+      <path d="M-66 -24L-108 -50Q-116 -52 -114 -42L-104 -4ZM-66 28L-108 52Q-116 54 -114 44L-104 8Z" fill="#1f2a44"/>
+      <rect x="-14" y="43" width="50" height="19" rx="8" fill="#3b3350"/><rect x="-8" y="49" width="38" height="7" rx="3" fill="#bde7ff"/>
+      <path d="M-104 2C-86 -34 -36 -46 14 -46C66 -46 104 -26 104 0C104 26 66 46 14 46C-36 46 -86 34 -104 2Z" fill="#79c23f"/>
+      <circle cx="-40" cy="-18" r="7" fill="#5f9f2c"/><circle cx="-20" cy="20" r="5" fill="#5f9f2c"/>
+      <circle cx="42" cy="-3" r="16" fill="#fff"/><circle cx="46" cy="1" r="8" fill="#2e2442"/><path d="M20 -20L42 -9L66 -22" stroke="#2e2442" stroke-width="6.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M26 24Q44 32 62 19" stroke="#2e2442" stroke-width="3.6" fill="none" stroke-linecap="round"/>
+      <path d="M8 -42C14 -76 72 -72 78 -33Q42 -48 8 -42Z" fill="#1f2a44"/><path d="M2 -38Q44 -52 102 -25Q62 -36 2 -31Z" fill="#ff8c1f"/>
+    </g>
+    <g transform="translate(780 118)"><circle r="13" fill="#fff" stroke="#c9c9d2"/><path d="M-7 -10Q-1 0 -7 10M7 -10Q1 0 7 10" stroke="#d8343a" stroke-width="2" fill="none"/></g>
+    <g transform="translate(560 286)">
+      <ellipse cx="0" cy="46" rx="44" ry="6" opacity=".2"/>
+      <path d="M44 14L78 -62" stroke="#d9a35e" stroke-width="13" stroke-linecap="round"/>
+      <path id="b" d="M-46 40 Q-46 -50 0 -50 Q46 -50 46 40 Q34 28 23 40 Q11 28 0 40 Q-11 28 -23 40 Q-34 28 -46 40Z" fill="#9e61f2"/>
+      <path d="M-45 14L-14 16L0 25L14 16L45 14Q46 26 46 40Q34 28 23 40Q11 28 0 40Q-11 28 -23 40Q-34 28 -46 40Z" fill="#fff"/>
+      <path d="M-34 -30Q0 -70 34 -30Z" fill="#ffc733"/><ellipse cy="-30" rx="38" ry="5" fill="#7e45d0"/>
+      <circle cx="4" cy="-9" r="17" fill="#fff"/><circle cx="9" cy="-12" r="9" fill="#2e2442"/><circle cx="6" cy="-16" r="3.2" fill="#fff"/>
+      <circle cx="45" cy="14" r="6" fill="#8e51e0"/>
+    </g>
+  </svg>
+  <div class="title">
+    <h1>Moonshot!</h1>
+    <p>A home run derby for iPhone</p>
+  </div>
+</header>
+
+<nav aria-label="On this page">
+  <div class="row">
+    <a href="#support">How to play</a>
+    <a href="#faq">Questions</a>
+    <a href="#privacy">Privacy</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main>
+<section id="support">
+  <h2>How to play</h2>
+  <p class="lede">A ring closes in on each pitch. Flick up when it turns green. You have 60 seconds or 3 outs, whichever comes first.</p>
+  <ul>
+    <li><b>Green</b> is a hit. <b>Gold</b> is a perfect one.</li>
+    <li><b>Flick harder</b> to hit it farther. Swing a little early or late to send it to one side.</li>
+    <li><b>Points:</b> 1 for a single, 2 for a double, 3 for a triple, 5 for a home run and 10 for a really long one.</li>
+    <li><b>Home runs in a row</b> are worth double.</li>
+    <li><b>Glowing targets:</b> land one on the grass for 5 more points, or in the stands for 10 more.</li>
+    <li><b>The video board, the blimp and the moon:</b> a perfect, hard swing can hit them for 10 more points. Flick right at the blimp by day or the moon at night.</li>
+    <li><b>Outs:</b> swinging and missing, letting a pitch go by, and foul balls. (A foul can't be your last out.)</li>
+    <li><b>Pause:</b> tap Smoop at any time.</li>
+  </ul>
+  <h3>Watch out for slow pitches</h3>
+  <p>If Sludge leans to one side before he throws, a changeup is coming. Wait for the ring.</p>
+  <h3>Jerseys and settings</h3>
+  <p>The gear opens Settings, where you can pick a jersey and number for Smoop or make your own colors, change the style and hair, bat left or right, play in the day or at night, and turn sound and vibration on or off. Every jersey is free.</p>
+  <h3>On a foldable iPhone</h3>
+  <p>Open it and turn it sideways to see the whole ballpark, from foul pole to foul pole.</p>
+</section>
+
+<section id="faq">
+  <h2>Questions</h2>
+  <details><summary>My score isn't on the leaderboard.</summary><p>Make sure you're signed in to Game Center in your iPhone's Settings. Scores you made while offline are sent the next time you open the game.</p></details>
+  <details><summary>Why don't I see my friends' scores?</summary><p>The Friends list shows your Game Center friends who have played Moonshot!. iOS asks for your permission the first time.</p></details>
+  <details><summary>The game is silent.</summary><p>Check that Sound is on in the game's Settings, and that your iPhone isn't in Silent mode or turned all the way down.</p></details>
+  <details><summary>Does it need an internet connection?</summary><p>No. You can play offline. Ads and leaderboards only load when you're connected.</p></details>
+  <details><summary>Are there ads or in-app purchases?</summary><p>The game is free and supported by ads. A full-screen ad shows now and then between games, never during one. You can also choose to watch an ad for 15 seconds and 1 more out when a game ends. There's nothing to buy.</p></details>
+  <details><summary>Can I turn off ad tracking?</summary><p>Yes. Change your answer any time in Settings &gt; Privacy &amp; Security &gt; Tracking. You'll still see ads, just less personalized ones.</p></details>
+</section>
+
+<section id="privacy">
+  <h2>Privacy policy</h2>
+  <p class="lede">Effective December 23, 2026. Developer: Lamar Anderson.</p>
+  <p class="big">The developer doesn't collect or sell your personal information. The game shows ads from Google AdMob, which collects some data to show and measure those ads.</p>
+
+  <h3>What stays on your iPhone</h3>
+  <p>The game saves your best scores and your settings (jersey, number, style, batting side, day or night, sound and vibration) on your device. Your settings never leave your iPhone. Deleting the app removes what it saved.</p>
+
+  <h3>Game Center</h3>
+  <p>If you're signed in to Apple's Game Center, your scores are sent to Apple for the leaderboards, where other players can see them with your Game Center name. If you allow it, the game reads your Game Center friends list to show their scores to you. The developer doesn't store that list. Apple handles this data under <a href="https://www.apple.com/legal/privacy/">its privacy policy</a>. You can play without Game Center.</p>
+
+  <h3>Ads from Google AdMob</h3>
+  <p>Moonshot! is free and shows ads between games, and optional ads for extra time, through Google AdMob. To show, limit and measure ads, and to prevent fraud, Google may collect:</p>
+  <ul>
+    <li>Your device's advertising identifier, only if you allow tracking when the game asks.</li>
+    <li>Other device or app identifiers.</li>
+    <li>Your IP address and approximate location (city or region, never precise GPS).</li>
+    <li>Information about the ads you see and tap, and how you use the app.</li>
+    <li>Crash and performance information, and basic device details.</li>
+  </ul>
+  <p>How Google uses this data is described in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
+
+  <h3>Your choices</h3>
+  <ul>
+    <li><b>Tracking:</b> the first time the game opens, iOS asks whether Moonshot! may track you across other companies' apps and websites. If you say no, the advertising identifier isn't shared and ads are less personalized. Change it any time in Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
+    <li><b>Europe and the UK:</b> players there see Google's consent message and can choose how their data is used for ads.</li>
+  </ul>
+
+  <h3>What the game doesn't do</h3>
+  <ul>
+    <li>No accounts to create.</li>
+    <li>No access to your contacts, photos, precise location, camera or microphone.</li>
+    <li>No analytics beyond what AdMob collects for ads.</li>
+  </ul>
+
+  <h3>Children</h3>
+  <p>The game is suitable for all ages but isn't directed at children under 13, and the developer doesn't knowingly collect personal information from them.</p>
+
+  <h3>Changes</h3>
+  <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Questions, bug reports or ideas? Get in touch with the developer, Lamar Anderson.</p>
+  <p><b>Email:</b> <a href="mailto:landersonjr31@yahoo.com">landersonjr31@yahoo.com</a></p>
+</section>
+</main>
+
+<footer>Moonshot! is made by Smoop Games. It is not affiliated with any sports league or team. · <a href="../">All Smoop Games</a></footer>
+</body>
+</html>
